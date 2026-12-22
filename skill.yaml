@@ -1,0 +1,5 @@
+name: "voice_cloning_dubbing"
+title: "克隆音色配音"
+description: "触发词「用克隆音色配音」。用经同意的声音克隆配音：先试听确认，再批量生成。"
+category: "Media and creativity"
+include_in_prompt: true
